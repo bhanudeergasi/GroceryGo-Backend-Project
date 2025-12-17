@@ -1,0 +1,50 @@
+{
+  "vegetables": [
+    { "title": "Red Onion", "description": "Fresh Nashik onions, essential for curries.", "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=400&q=80", "variants": [{ "label": "1 kg", "price": 40 }, { "label": "2 kg", "price": 75 }, { "label": "5 kg", "price": 180 }] },
+    { "title": "Potato (New Crop)", "description": "Starchy and fresh potatoes.", "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80", "variants": [{ "label": "1 kg", "price": 30 }, { "label": "2 kg", "price": 55 }] },
+    { "title": "Tomato (Hybrid)", "description": "Juicy red tomatoes.", "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=400&q=80", "variants": [{ "label": "500 g", "price": 20 }, { "label": "1 kg", "price": 38 }] },
+    { "title": "Green Chilli", "description": "Spicy Indian green chillies.", "image": "https://images.unsplash.com/photo-1620987309904-e22a4d33400d?w=400&q=80", "variants": [{ "label": "100 g", "price": 10 }, { "label": "250 g", "price": 22 }] },
+    { "title": "Ginger", "description": "Fresh root ginger.", "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=400&q=80", "variants": [{ "label": "100 g", "price": 15 }, { "label": "250 g", "price": 35 }] },
+    { "title": "Garlic", "description": "Aromatic garlic bulbs.", "image": "https://images.unsplash.com/photo-1615485500704-8e99099928b3?w=400&q=80", "variants": [{ "label": "250 g", "price": 40 }] },
+    { "title": "Coriander Leaves", "description": "Fresh cilantro bunch.", "image": "https://images.unsplash.com/photo-1589136701550-252701f01c9b?w=400&q=80", "variants": [{ "label": "1 Bunch", "price": 15 }] },
+    { "title": "Cauliflower", "description": "Whole white cauliflower.", "image": "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=400&q=80", "variants": [{ "label": "1 pc", "price": 45 }] },
+    { "title": "Carrot (Ooty)", "description": "Sweet orange carrots.", "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400&q=80", "variants": [{ "label": "500 g", "price": 30 }, { "label": "1 kg", "price": 55 }] },
+    { "title": "Ladies Finger", "description": "Fresh okra.", "image": "https://images.unsplash.com/photo-1638392183204-747209e511d7?w=400&q=80", "variants": [{ "label": "500 g", "price": 25 }] }
+  ],
+  "fruits": [
+    { "title": "Banana Robusta", "description": "Yellow ripe bananas.", "image": "https://images.unsplash.com/photo-1571771896612-616780ecc73a?w=400&q=80", "variants": [{ "label": "1 kg", "price": 45 }] },
+    { "title": "Apple Royal Gala", "description": "Crunchy sweet apples.", "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80", "variants": [{ "label": "4 pcs", "price": 120 }, { "label": "1 kg", "price": 220 }] },
+    { "title": "Pomegranate", "description": "Ruby red seeds.", "image": "https://images.unsplash.com/photo-1593409156686-2763f01b3334?w=400&q=80", "variants": [{ "label": "1 kg", "price": 180 }] },
+    { "title": "Papaya", "description": "Semi-ripe papaya.", "image": "https://images.unsplash.com/photo-1617112848923-cc5645f94071?w=400&q=80", "variants": [{ "label": "1 pc", "price": 60 }] },
+    { "title": "Orange", "description": "Citrus Nagpur oranges.", "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=400&q=80", "variants": [{ "label": "1 kg", "price": 80 }] },
+    { "title": "Watermelon", "description": "Dark green watermelon.", "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&q=80", "variants": [{ "label": "1 pc", "price": 90 }] },
+    { "title": "Pineapple", "description": "Fresh whole pineapple.", "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400&q=80", "variants": [{ "label": "1 pc", "price": 70 }] },
+    { "title": "Grapes Black", "description": "Seedless black grapes.", "image": "https://images.unsplash.com/photo-1537640538965-175629c5db4d?w=400&q=80", "variants": [{ "label": "500 g", "price": 65 }] }
+  ],
+  "bakery": [
+    { "title": "White Bread", "description": "Daily fresh sandwich bread.", "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80", "variants": [{ "label": "400 g", "price": 40 }] },
+    { "title": "Whole Wheat Bread", "description": "Healthy brown bread.", "image": "https://images.unsplash.com/photo-1596952771221-5b72cb53556c?w=400&q=80", "variants": [{ "label": "400 g", "price": 50 }] },
+    { "title": "Burger Buns", "description": "Soft sesame buns.", "image": "https://images.unsplash.com/photo-1565257956636-f09c6df5418e?w=400&q=80", "variants": [{ "label": "4 pcs", "price": 35 }] },
+    { "title": "Milk Rusks", "description": "Crispy tea-time snack.", "image": "https://images.unsplash.com/photo-1579294800885-365b214f7765?w=400&q=80", "variants": [{ "label": "200 g", "price": 45 }] },
+    { "title": "Eggs", "description": "Farm fresh white eggs.", "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=400&q=80", "variants": [{ "label": "6 pcs", "price": 42 }, { "label": "12 pcs", "price": 80 }] },
+    { "title": "Butter", "description": "Salted butter block.", "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&q=80", "variants": [{ "label": "100 g", "price": 56 }, { "label": "500 g", "price": 270 }] },
+    { "title": "Cheese Slices", "description": "Processed cheese slices.", "image": "https://images.unsplash.com/photo-1624806992066-5d54471e9c57?w=400&q=80", "variants": [{ "label": "100 g", "price": 85 }] }
+  ],
+  "groceries": [
+    { "title": "Chakki Atta", "description": "Whole wheat flour.", "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=400&q=80", "variants": [{ "label": "5 kg", "price": 240 }, { "label": "10 kg", "price": 460 }] },
+    { "title": "Basmati Rice", "description": "Premium long grain rice.", "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80", "variants": [{ "label": "1 kg", "price": 120 }, { "label": "5 kg", "price": 580 }] },
+    { "title": "Toor Dal", "description": "Protein rich dal.", "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&q=80", "variants": [{ "label": "1 kg", "price": 140 }] },
+    { "title": "Sunflower Oil", "description": "Refined cooking oil.", "image": "https://images.unsplash.com/photo-1474979266404-7cadd259c308?w=400&q=80", "variants": [{ "label": "1 L", "price": 160 }] },
+    { "title": "Sugar", "description": "Refined white sugar.", "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&q=80", "variants": [{ "label": "1 kg", "price": 44 }] },
+    { "title": "Salt", "description": "Iodized table salt.", "image": "https://images.unsplash.com/photo-1518110925495-5fe2650208f9?w=400&q=80", "variants": [{ "label": "1 kg", "price": 25 }] },
+    { "title": "Tea Powder", "description": "Strong dust tea.", "image": "https://images.unsplash.com/photo-1563911892437-1feda9d8e07b?w=400&q=80", "variants": [{ "label": "250 g", "price": 120 }] },
+    { "title": "Coffee Powder", "description": "Instant coffee.", "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&q=80", "variants": [{ "label": "50 g", "price": 180 }] }
+  ],
+  "cosmetics": [
+    { "title": "Face Wash", "description": "Neem purification face wash.", "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80", "variants": [{ "label": "100 ml", "price": 140 }] },
+    { "title": "Body Lotion", "description": "Cocoa butter lotion.", "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=400&q=80", "variants": [{ "label": "200 ml", "price": 250 }] },
+    { "title": "Shampoo", "description": "Anti-dandruff shampoo.", "image": "https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?w=400&q=80", "variants": [{ "label": "180 ml", "price": 180 }] },
+    { "title": "Bath Soap", "description": "Moisturizing bar.", "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=400&q=80", "variants": [{ "label": "3 pcs", "price": 120 }] },
+    { "title": "Toothpaste", "description": "Salt and lemon paste.", "image": "https://images.unsplash.com/photo-1559563362-c667ba5f5480?w=400&q=80", "variants": [{ "label": "150 g", "price": 90 }] }
+  ]
+}
